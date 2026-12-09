@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#101318</color>
+    <color name="panel">#1A202B</color>
+    <color name="card">#1E2530</color>
+    <color name="chip">#293241</color>
+    <color name="focus">#3B4658</color>
+    <color name="accent">#93C5FD</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9AA4B2</color>
+    <color name="ok">#6EE7B7</color>
+    <color name="warn">#FCD34D</color>
+    <color name="error">#DC2626</color>
+</resources>

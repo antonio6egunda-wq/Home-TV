@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Home-TV</string>
+    <string name="settings_title">Configurações</string>
+    <string name="open_settings">Abrir definições</string>
+    <string name="about_desc">Informações deste dispositivo.</string>
+</resources>

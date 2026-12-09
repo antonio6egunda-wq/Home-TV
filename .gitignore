@@ -1,0 +1,23 @@
+# Gradle / build
+.gradle/
+build/
+app/build/
+/captures
+*.apk
+*.aab
+*.ap_
+*.dex
+.externalNativeBuild/
+.cxx/
+
+# Local configuration (cada máquina tem o seu SDK)
+local.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
